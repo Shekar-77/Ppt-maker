@@ -1,1 +1,1 @@
-# Ppt-maker
+# Ppt-generator
